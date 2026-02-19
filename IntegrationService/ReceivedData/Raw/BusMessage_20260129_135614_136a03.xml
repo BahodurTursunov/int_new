@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+				<root>
+				    <head>
+				        <session_id>8df69ca2-190d-4983-a786-19dadeae9b10</session_id>
+				        <application_key>192.168.206.23:7878</application_key>
+				    </head>
+				    <request>
+				        <protocol-version></protocol-version>
+				        <request-type>R_DR_GET_DATA</request-type>
+				        <dictionary>R_DR_GET_CONTRACT</dictionary>
+				        <Data></Data>
+				        <lastId>0</lastId>
+				        <state>0</state>
+				        <stateId>0</stateId>
+				        <stateMsg>
+Ошибка при поиске Хоз договора, ID=96068714996</stateMsg>
+				    </request>
+				</root>

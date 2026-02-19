@@ -1,0 +1,15 @@
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\XmlExporter.csproj.AssemblyReference.cache
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\XmlExporter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\XmlExporter.AssemblyInfoInputs.cache
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\XmlExporter.AssemblyInfo.cs
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\XmlExporter.csproj.CoreCompileInputs.cache
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\bin\Debug\net6.0\XmlExporter.exe
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\bin\Debug\net6.0\XmlExporter.deps.json
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\bin\Debug\net6.0\XmlExporter.runtimeconfig.json
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\bin\Debug\net6.0\XmlExporter.dll
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\bin\Debug\net6.0\XmlExporter.pdb
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\XmlExporter.dll
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\refint\XmlExporter.dll
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\XmlExporter.pdb
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\XmlExporter.genruntimeconfig.cache
+C:\Users\umaru\.gemini\antigravity\scratch\XmlExporter\obj\Debug\net6.0\ref\XmlExporter.dll
