@@ -4,11 +4,7 @@ namespace XmlExporter;
 
 internal class Program
 {
-    // ================== CONFIG ==================
-    //private static readonly string ForwardUrl = "http://192.168.206.23/Integration/odata/Integration/ProcessResponseFromIS##";
     private static readonly string ForwardUrl = "http://10.10.2.53:9850"; // Production
-
-    // private static readonly string ForwardUrl = "http://192.168.7.62:5150/api/Tms/AddTms"; // Alternative
 
     private static readonly long[] contractIds = new long[]
     {
@@ -117,7 +113,7 @@ internal class Program
         sb.AppendLine("<root>");
         sb.AppendLine("    <head>");
         sb.AppendLine($"        <session_id>{Guid.NewGuid()}</session_id>");
-        sb.AppendLine("        <application_key>172.20.70.84:7878/Migration##</application_key>");
+        sb.AppendLine("        <application_key>172.20.70.87:7877/Integration/odata/Integration/ProcessResponseFromIS##</application_key>");
         sb.AppendLine("    </head>");
         sb.AppendLine("    <request>");
         sb.AppendLine("        <protocol-version>1.00</protocol-version>");
@@ -140,7 +136,7 @@ internal class Program
         sb.AppendLine("<root>");
         sb.AppendLine("    <head>");
         sb.AppendLine($"        <session_id>{Guid.NewGuid()}</session_id>");
-        sb.AppendLine("        <application_key>172.20.70.84:7878/Migration##</application_key>");
+        sb.AppendLine("        <application_key>172.20.70.87:7878/Integration/odata/Integration/ProcessResponseFromIS##</application_key>");
         sb.AppendLine("    </head>");
         sb.AppendLine("    <request>");
         sb.AppendLine("        <protocol-version>1.00</protocol-version>");

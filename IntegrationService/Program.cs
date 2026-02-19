@@ -3,20 +3,18 @@ using IntegrationService.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+
 builder.Services.AddControllers()
-    .AddXmlSerializerFormatters(); // Add XML support
-
-// Register IntegrationService
-builder.Services.AddScoped<IIntegrationService, IntegrationService.Services.IntegrationService>();
-
-// Configure Kestrel to listen on specific IP
-builder.WebHost.ConfigureKestrel(options =>
-{
-    options.ListenAnyIP(7878); // Listen on all IPs on port 5150
-});
+    .AddXmlSerializerFormatters(); // На всякий случай для XML
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+// Регистрируем сервис обработки входящих XML (как было)
+builder.Services.AddScoped<IIntegrationService, IntegrationService.Services.IntegrationService>();
+
+// Регистрируем сервис отправки (новый). Используем HttpClient.
+builder.Services.AddHttpClient<IBusSenderService, BusSenderService>();
 
 var app = builder.Build();
 

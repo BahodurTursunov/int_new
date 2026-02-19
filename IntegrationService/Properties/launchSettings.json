@@ -3,8 +3,9 @@
     "IntegrationService": {
       "commandName": "Project",
       "dotnetRunMessages": true,
-      "launchBrowser": false,
-      "applicationUrl": "http://0.0.0.0:7878",
+      "launchBrowser": true,
+      //"applicationUrl": "http://192.168.106.5:7877",
+      "applicationUrl": "http://172.20.70.87:7877",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
       }

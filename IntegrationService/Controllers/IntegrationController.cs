@@ -1,10 +1,11 @@
 using IntegrationService.Services;
 using Microsoft.AspNetCore.Mvc;
+using System.Text;
 
 namespace IntegrationService.Controllers;
 
 [ApiController]
-[Route("Migration")]
+[Route("Integration/odata/Integration/")]
 public class IntegrationController : ControllerBase
 {
     private readonly IIntegrationService _integrationService;
@@ -18,44 +19,37 @@ public class IntegrationController : ControllerBase
         _logger = logger;
     }
 
-    public class IntegrationRequest
-    {
-        public string XmlData { get; set; }
-    }
-
-    [HttpPost]
-    public async Task<IActionResult> ProcessResponseFromIS([FromBody] IntegrationRequest request)
+    [HttpPost("ProcessResponseFromIS")]
+    [Consumes("application/xml", "text/xml")] // Указываем, что ждем XML
+    public async Task<IActionResult> ProcessResponseFromIS()
     {
         try
         {
-            if (request == null || string.IsNullOrWhiteSpace(request.XmlData))
+            string xmlContent;
+
+            // Считываем сырое тело запроса (Raw XML)
+            using (var reader = new StreamReader(Request.Body, Encoding.UTF8))
             {
-                return BadRequest("Invalid request: xmlData is missing or empty.");
+                xmlContent = await reader.ReadToEndAsync();
             }
 
-            _logger.LogInformation("Received JSON request. xmlData length: {Length}", request.XmlData.Length);
-
-            // Decode Base64 XML
-            string decodedXml;
-            try
+            if (string.IsNullOrWhiteSpace(xmlContent))
             {
-                var base64Bytes = Convert.FromBase64String(request.XmlData);
-                decodedXml = System.Text.Encoding.UTF8.GetString(base64Bytes);
-                _logger.LogInformation("Successfully decoded Base64 XML. Length: {Length}", decodedXml.Length);
-            }
-            catch (FormatException)
-            {
-                return BadRequest("Invalid Base64 string in xmlData.");
+                _logger.LogWarning("Received empty request body.");
+                return BadRequest("Invalid request: XML body is empty.");
             }
 
-            // Forward decoded XML to service for processing and saving
-            await _integrationService.AcceptBusResponseAsync(decodedXml);
+            _logger.LogInformation("Received XML request. Length: {Length}", xmlContent.Length);
+
+            // Передаем XML строку в сервис для сохранения
+            // Декодирование Base64 больше не нужно, так как мы получаем XML напрямую
+            await _integrationService.AcceptBusResponseAsync(xmlContent);
 
             return NoContent();
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "Error processing request");
+            _logger.LogError(ex, "Error processing XML request");
             return StatusCode(500, "Internal server error");
         }
     }

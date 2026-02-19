@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Data>
+  <Document>
+    <ID></ID>
+    <ExternalID>20858995360</ExternalID>
+    <DocumentKind>61897675533</DocumentKind>
+    <DocumentGroup>61897925794</DocumentGroup>
+    <Subject>пусто</Subject>
+    <Name>001/МНДСЭ ш. Хучанд</Name>
+    <CounterpartySignatory></CounterpartySignatory>
+    <Department>1840816868</Department>
+    <ResponsibleEmployee></ResponsibleEmployee>
+    <Author></Author>
+    <ResponsibleAccountant>19018800403</ResponsibleAccountant>
+    <ResponsibleDepartment>1840816868</ResponsibleDepartment>
+    <RBO></RBO>
+    <ValidFrom>15.10.2019</ValidFrom>
+    <ValidTill>14.10.2020</ValidTill>
+    <СhangeReason></СhangeReason>
+    <AccountDebtCredt>17517972700010101023</AccountDebtCredt>
+    <AccountFutureExpense></AccountFutureExpense>
+    <CorrAcc>20204972922033400265</CorrAcc>
+    <InternalAcc></InternalAcc>
+    <Bank>10595307</Bank>
+    <TotalAmount>42788</TotalAmount>
+    <Currency>TJS</Currency>
+    <OperationCurrency>TJS</OperationCurrency>
+    <VATApplicable></VATApplicable>
+    <VATRate>0</VATRate>
+    <VATAmount>0</VATAmount>
+    <IncomeTaxRate>0</IncomeTaxRate>
+    <PaymentRegion></PaymentRegion>
+    <PaymentTaxRegion></PaymentTaxRegion>
+    <BatchProcessing>false</BatchProcessing>
+    <PaymentMethod></PaymentMethod>
+    <PaymentFrequency>Пусто</PaymentFrequency>
+    <IsPartialPayment></IsPartialPayment>
+    <IsEqualPayment>false</IsEqualPayment>
+    <AmountForPeriod>0</AmountForPeriod>
+    <Note></Note>
+    <RegistrationNumber>86</RegistrationNumber>
+    <RegistrationDate>15.10.2019</RegistrationDate>
+    <CounterpartyExternalId>20859003503</CounterpartyExternalId>
+  </Document>
+</Data>
